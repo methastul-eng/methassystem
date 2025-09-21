@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เบิกวัตถุดิบ - ระบบเบิกจ่าย</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=IBM+Plex+Sans+Thai:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout">
+    <aside class="sidebar-new">
+      <div class="logo">
+        <i class="fa-solid fa-fire-burner"></i>
+        <span>หมูกระทะเดลิเวอรี่</span>
+      </div>
+      <nav class="main-nav">
+        <a href="main.html" class="nav-item"><i class="fa-solid fa-home"></i> หน้าหลัก</a>
+        <a href="borrow.html" class="nav-item active"><i class="fa-solid fa-basket-shopping"></i> เบิกวัตถุดิบ</a>
+        <a href="status.html" class="nav-item"><i class="fa-solid fa-clipboard-list"></i> สถานะการเบิก</a>
+        <a href="index.html" class="nav-item logout" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> ออกจากระบบ</a>
+      </nav>
+    </aside>
+
+    <main class="main-content-new">
+      <header class="page-header">
+        <h2 class="page-title"><i class="fa-solid fa-list-check icon-header"></i> ฟอร์มเบิกวัตถุดิบ</h2>
+      </header>
+      <div class="card-grid">
+        <div class="card form-card">
+          <div class="card-body">
+            <div class="form-group">
+              <label for="username">ชื่อผู้เบิก:</label>
+              <input id="username" type="text" placeholder="กรอกชื่อ-นามสกุล ผู้เบิก" />
+            </div>
+
+            <div class="form-group">
+              <label for="drug-type">ประเภทวัตถุดิบ:</label>
+              <select id="drug-type"></select>
+            </div>
+
+            <div class="form-group">
+              <label for="drug-name">ชื่อวัตถุดิบ:</label>
+              <select id="drug-name"></select>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">จำนวนที่ต้องการเบิก:</label>
+              <input id="quantity" type="number" min="1" placeholder="กรอกจำนวน (เช่น 5)" />
+            </div>
+
+            <button id="saveBtn" class="primary-button"><i class="fa-solid fa-circle-check"></i> บันทึกการเบิก</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

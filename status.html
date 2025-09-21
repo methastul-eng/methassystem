@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สถานะการเบิก - ระบบเบิกจ่าย</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=IBM+Plex+Sans+Thai:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout">
+    <aside class="sidebar-new">
+      <div class="logo">
+        <i class="fa-solid fa-fire-burner"></i>
+        <span>หมูกระทะเดลิเวอรี่</span>
+      </div>
+      <nav class="main-nav">
+        <a href="main.html" class="nav-item"><i class="fa-solid fa-home"></i> หน้าหลัก</a>
+        <a href="borrow.html" class="nav-item"><i class="fa-solid fa-basket-shopping"></i> เบิกวัตถุดิบ</a>
+        <a href="status.html" class="nav-item active"><i class="fa-solid fa-clipboard-list"></i> สถานะการเบิก</a>
+        <a href="index.html" class="nav-item logout" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> ออกจากระบบ</a>
+      </nav>
+    </aside>
+
+    <main class="main-content-new">
+      <header class="page-header">
+        <h2 class="page-title"><i class="fa-solid fa-receipt icon-header"></i> รายงานสถานะการเบิกวัตถุดิบ</h2>
+      </header>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>ประวัติการเบิกทั้งหมด (Real-time)</h3>
+          </div>
+          <div class="card-body">
+            <table id="status-table" class="data-table">
+              <thead>
+                <tr>
+                  <th>ชื่อผู้เบิก</th>
+                  <th>ประเภท</th>
+                  <th>วัตถุดิบ</th>
+                  <th>จำนวน</th>
+                  <th>วัน/เวลา</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
